@@ -1,0 +1,85 @@
+{
+  "meta": {"lang": "nl", "locale": "nl_NL", "label": "Nederlands", "dir": "ltr"},
+  "skip": "Direct naar de inhoud",
+  "language_label": "Taal",
+  "nav": {
+    "plates": "De plaatjes",
+    "checkup": "Check-up",
+    "share": "Delen",
+    "duo": "iPhone Duo",
+    "pro": "Pro",
+    "support": "Support",
+    "privacy": "Privacy"
+  },
+  "hero": {
+    "cta": "Download in de App Store",
+    "note": "Gratis te downloaden · Check-up, widgets en trends inbegrepen · Geen account, geen advertenties",
+    "shot_alt": "DeviceCard op de iPhone: een typeplaatje van geborsteld titanium met het model, de chip, het geheugen, de opslag en het scherm, boven kleinere metalen plaatjes voor elke meetwaarde"
+  },
+  "shots": {
+    "materials_alt": "Het typeplaatje en de plaatjes in een ander materiaal, verlicht door dezelfde lamp",
+    "storage_alt": "De pagina Opslag: de vrije ruimte op een meter en 30 dagen vrije ruimte, uitgezet op registratiepapier",
+    "checkup_alt": "De check-up: een lijst met tests voor scherm, aanraking, luidsprekers, voelbare signalen, sensors en knoppen, met het resultaat gestempeld op een plaatje",
+    "share_alt": "Het deelvenster: een afdruk van het typeplaatje, de plaatjeskiezer, lay-outs en materialen",
+    "widgets_alt": "DeviceCard-widgets: het typeplaatje en vrije opslag, in volle kleur en getint",
+    "cover_alt": "iPhone Duo dichtgeklapt: het typeplaatje op het buitenscherm met een rail met draaiknoppen ernaast",
+    "book_alt": "iPhone Duo opengeklapt: plaatjes op de linkerpagina, de details van een onderdeel op de rechterpagina",
+    "tabletop_alt": "iPhone Duo half open op tafel: het typeplaatje staat op de bovenste helft, de plaatjes liggen op de onderste helft"
+  },
+  "pro": {
+    "free_title": "Gratis",
+    "free": ["Zilverkleurig en grafietgrijs aluminium", "Elk bureau", "Delen als Kaart, met de App Store-code", "Check-up, trends, widgets en Siri"],
+    "cta": "Ontgrendel in de app"
+  },
+  "foot": {
+    "rights": "© 2026 hiimobapps. Gemaakt door één ontwikkelaar.",
+    "contact": "Contact",
+    "apple": "Apple, iPhone, iPhone Duo, Siri en App Store zijn handelsmerken van Apple Inc."
+  },
+  "notfound": {
+    "title": "Hier staat niets gegraveerd",
+    "text": "De pagina die je zoekt, staat niet op dit plaatje.",
+    "back": "Terug naar DeviceCard"
+  },
+  "privacy": {
+    "title": "Privacybeleid",
+    "description": "DeviceCard verzamelt geen persoonsgegevens. Alles wat de app toont, wordt op je iPhone uitgelezen en blijft daar.",
+    "updated": "Laatst bijgewerkt: {date}",
+    "intro": "DeviceCard laat zien waar je iPhone van gemaakt is. De app leest die informatie op je iPhone uit en houdt haar daar. Ze verzamelt, bewaart en deelt geen persoonsgegevens. Er is geen account, geen reclame en geen analyse.",
+    "sections": [
+      {"title": "Apparaatinformatie", "text": ["Het model, de chip, het geheugen, de opslag, de batterij, het scherm, de camera's, het netwerk, de sensors en de systeemgegevens worden op je iPhone uit iOS uitgelezen, terwijl de app open is of wanneer een van de widgets wordt ververst. Ze worden nergens naartoe gestuurd.", "Netwerkadressen op de pagina Netwerk verlaten je iPhone nooit en worden weggelaten uit gedeelde afbeeldingen."]},
+      {"title": "Trends", "text": ["Om de trends van opslag en batterij te tekenen, houdt DeviceCard op je iPhone een logboek bij van de vrije ruimte en het batterijniveau. Dat wordt vastgelegd terwijl de app open is, wanneer de widgets worden ververst en tijdens 'Ververs op achtergrond'. Oudere metingen worden uitgedund en het logboek wordt 90 dagen bewaard. Net als andere appgegevens zit het in de reservekopieën van je iPhone, en als je de app verwijdert, wordt het ook verwijderd."]},
+      {"title": "Check-up", "text": ["De check-up gebruikt het scherm, het touchscreen, de luidsprekers, de voelbare signalen, de bewegingssensors, het kompas, de nabijheidssensor, de volumeknoppen en, op iPhone Duo, het scharnier. Hij vraagt geen toestemming: geen toegang tot camera, microfoon, locatie of 'Beweging en conditie'. De resultaten worden alleen op je iPhone bewaard."]},
+      {"title": "Foto's en delen", "text": ["Afbeeldingen die je deelt, gaan alleen naar de plek waar je ze via het deelpaneel naartoe stuurt. Om een Live Photo te bewaren, vraagt de app toestemming om foto's aan je fotobibliotheek toe te voegen; DeviceCard kan je bibliotheek niet zien of lezen.", "De App Store-code op gedeelde afbeeldingen linkt naar de pagina van DeviceCard in de App Store. De code bevat geen informatie over jou of je apparaat."]},
+      {"title": "Siri, Opdrachten en Spotlight", "text": ["Antwoorden voor Siri en Opdrachten, zoals de vrije opslag of het batterijniveau, worden op je iPhone berekend. De pagina's van de app worden op je iPhone aan de index van Spotlight toegevoegd, zodat je ernaar kunt zoeken."]},
+      {"title": "Ultra Wideband", "text": ["DeviceCard controleert alleen of je iPhone Ultra Wideband ondersteunt. De app zoekt nooit naar apparaten in de buurt."]},
+      {"title": "Aankopen", "text": ["Aankopen worden door Apple via de App Store afgehandeld. De app ontvangt op je iPhone alleen een overzicht van wat je hebt gekocht, zodat ze dat kan ontgrendelen. Wij zien nooit je naam, je betaalgegevens of je Apple Account."]},
+      {"title": "Geen tracking", "text": ["De app bevat geen analyse-, advertentie- of trackingcode en heeft geen eigen server. Ze werkt offline; het enige netwerkverkeer is tussen je iPhone en Apple, wanneer producten worden geladen, gekocht of hersteld, of wanneer je vanuit de app de App Store opent."]},
+      {"title": "Instellingen", "text": ["Je voorkeuren, zoals het materiaal, het bureau en je gravure, worden op je iPhone bewaard en alleen gedeeld met de eigen widgets van DeviceCard."]},
+      {"title": "Kinderen", "text": ["DeviceCard verzamelt van niemand informatie, ook niet van kinderen."]},
+      {"title": "Deze website", "text": ["Deze site bestaat uit statische pagina's die op GitHub Pages worden gehost. Ze gebruikt geen cookies, geen analyse en geen bronnen van derden. GitHub kan technische gegevens zoals IP-adressen verwerken om de site te leveren en te beveiligen; zie de privacyverklaring van GitHub."]},
+      {"title": "Wijzigingen", "text": ["Als dit beleid verandert, wordt de nieuwe versie met een nieuwe datum op deze pagina gepubliceerd."]}
+    ],
+    "contact": "Vragen over privacy? Schrijf naar"
+  },
+  "support": {
+    "title": "Support",
+    "description": "Hulp bij DeviceCard: meetwaarden, batterijconditie, trends, widgets, delen, aankopen, de check-up en iPhone Duo.",
+    "intro": "Antwoorden op de vragen die het vaakst worden gesteld. Staat jouw vraag er niet bij? Schrijf ons. Elk bericht wordt gelezen.",
+    "faq": [
+      {"q": "Waar vind ik de batterijconditie en het aantal cycli?", "a": "iOS houdt die voor zichzelf, dus geen enkele app kan ze uitlezen. Je vindt ze in de app Instellingen onder Batterij › Batterijconditie. DeviceCard toont het laadniveau, of de batterij wordt opgeladen, de energiebesparingsmodus en na verloop van tijd ook de trend van de batterij."},
+      {"q": "Waarom staat er bij een meetwaarde een streepje?", "a": "Sommige meetwaarden verschijnen pas even nadat de app is geopend. Een streepje betekent dat iOS die waarde op deze iPhone niet doorgeeft, bijvoorbeeld voor een camera of sensor die het model niet heeft."},
+      {"q": "Hoe werken de trends?", "a": "DeviceCard noteert de vrije ruimte en het batterijniveau terwijl de app open is, telkens wanneer de widgets worden ververst en tijdens 'Ververs op achtergrond'. Laat 'Ververs op achtergrond' aanstaan voor DeviceCard (Instellingen › Apps › DeviceCard) voor vollere grafieken. De pagina Opslag toont 30 dagen, de pagina Batterij de laatste twee dagen. Alles blijft 90 dagen op je iPhone."},
+      {"q": "Hoe voeg ik de widgets toe?", "a": "Houd een leeg gedeelte van het beginscherm ingedrukt, tik op 'Wijzig' en daarna op 'Voeg widget toe', en zoek naar DeviceCard. Voor het toegangsscherm houd je het toegangsscherm ingedrukt, tik je op 'Pas aan' en daarna op 'Toegangsscherm', en voeg je de opslagwidget toe."},
+      {"q": "Hoe deel ik een plaatje of bewaar ik een Live Photo?", "a": "Tik op de deelknop op het bureau of op een willekeurige pagina. Kies onder 'Onderwerp' het typeplaatje of een plaatje, kies een lay-out en sleep over de voorvertoning om het licht te verplaatsen. Tik daarna op 'Deel'. Met Pro bewaart 'Live Photo' de afdruk direct in Foto's (DeviceCard vraagt alleen toestemming om foto's toe te voegen); vandaar blijft hij live in Berichten en andere apps."},
+      {"q": "Wat is gratis en wat voegt Pro toe?", "a": "Gratis: zilverkleurig en grafietgrijs aluminium, elk bureau, delen als Kaart met een klein watermerk en de App Store-code, de check-up, trends, widgets en Siri. DeviceCard Pro, een eenmalige aankoop, voegt alle materialen toe, de lay-outs Story, Vierkant en Spread, Live Photos, achtergronden, je eigen gravure, export in hoge resolutie en afbeeldingen zonder watermerk. Je kunt ook één materiaalcollectie los kopen. Elke Pro-optie kun je eerst uitproberen in de voorvertoning bij het delen."},
+      {"q": "Hoe herstel ik aankopen op een nieuwe iPhone?", "a": "Open Instellingen in DeviceCard en tik op 'Herstel aankopen', met hetzelfde Apple Account waarmee je hebt gekocht. DeviceCard Pro en de collecties werken ook met 'Delen met gezin'."},
+      {"q": "Vraagt de check-up om toestemmingen?", "a": "Nee. De check-up gebruikt geen camera, microfoon, locatie of 'Beweging en conditie'. Tests die op je iPhone niet kunnen worden uitgevoerd, zoals de vouwtest als iPhone Duo dichtgeklapt is, worden als niet beschikbaar getoond in plaats van als niet geslaagd."},
+      {"q": "Wat doet DeviceCard op iPhone Duo?", "a": "Dichtgeklapt toont het buitenscherm het typeplaatje met een rail met draaiknoppen ernaast. Opengeklapt liggen de plaatjes en hun details op tegenoverliggende pagina's aan weerszijden van het scharnier. Half open op tafel gaat het typeplaatje rechtop staan en volgt de lamp het scharnier. De check-up voegt een scharniertest en een vouwtest toe, en de lay-out Spread wordt afgedrukt in de verhoudingen van het opengeklapte toestel."},
+      {"q": "Hoe wijzig ik de taal?", "a": "DeviceCard volgt de taal van je iPhone. Wil je een andere taal, open dan de app Instellingen en tik op 'Apps', dan op 'DeviceCard' en daarna op 'Taal'."},
+      {"q": "Welke iPhones worden ondersteund?", "a": "Elke iPhone met iOS 18 of nieuwer. Voor de lay-outs voor iPhone Duo heb je een iPhone Duo nodig."}
+    ],
+    "contact_title": "Contact",
+    "contact": "Schrijf naar {email}. Werkt er iets niet? Vermeld dan je iPhone-model en iOS-versie."
+  }
+}

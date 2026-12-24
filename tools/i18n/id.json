@@ -1,0 +1,85 @@
+{
+  "meta": {"lang": "id", "locale": "id_ID", "label": "Bahasa Indonesia", "dir": "ltr"},
+  "skip": "Langsung ke konten",
+  "language_label": "Bahasa",
+  "nav": {
+    "plates": "Pelat",
+    "checkup": "Pemeriksaan",
+    "share": "Berbagi",
+    "duo": "iPhone Duo",
+    "pro": "Pro",
+    "support": "Dukungan",
+    "privacy": "Privasi"
+  },
+  "hero": {
+    "cta": "Unduh di App Store",
+    "note": "Gratis diunduh · Termasuk pemeriksaan, widget, dan tren · Tanpa akun, tanpa iklan",
+    "shot_alt": "DeviceCard di iPhone: pelat nama titanium bertekstur sikat berisi model, chip, memori, penyimpanan, dan layar, di atas pelat-pelat logam yang lebih kecil untuk setiap data"
+  },
+  "shots": {
+    "materials_alt": "Pelat nama dan pelat-pelat dalam material lain, diterangi lampu yang sama",
+    "storage_alt": "Halaman Penyimpanan: ruang kosong pada meteran dan grafik ruang kosong 30 hari di kertas perekam grafik",
+    "checkup_alt": "Pemeriksaan: daftar tes untuk layar, sentuhan, speaker, haptik, sensor, dan tombol, dengan hasil yang dicap pada sebuah pelat",
+    "share_alt": "Penyusun berbagi: cetakan pelat nama, pemilih pelat, tata letak, dan material",
+    "widgets_alt": "Widget DeviceCard: pelat nama dan ruang kosong, dalam warna penuh dan diwarnai",
+    "cover_alt": "iPhone Duo terlipat: pelat nama di layar luar dengan deretan kenop di sampingnya",
+    "book_alt": "iPhone Duo terbuka: pelat di halaman kiri, detail sebuah bagian di halaman kanan",
+    "tabletop_alt": "iPhone Duo setengah terbuka di atas meja: pelat nama berdiri di bagian atas, pelat-pelat terbaring di bagian bawah"
+  },
+  "pro": {
+    "free_title": "Gratis",
+    "free": ["Aluminium perak dan grafit", "Semua meja", "Berbagi Kartu, dengan kode QR App Store", "Pemeriksaan, tren, widget, dan Siri"],
+    "cta": "Buka kunci di app"
+  },
+  "foot": {
+    "rights": "© 2026 hiimobapps. Dibuat oleh satu pengembang.",
+    "contact": "Kontak",
+    "apple": "Apple, iPhone, iPhone Duo, Siri, dan App Store adalah merek dagang Apple Inc."
+  },
+  "notfound": {
+    "title": "Tidak ada yang terukir di sini",
+    "text": "Halaman yang Anda cari tidak ada di pelat ini.",
+    "back": "Kembali ke DeviceCard"
+  },
+  "privacy": {
+    "title": "Kebijakan Privasi",
+    "description": "DeviceCard tidak mengumpulkan data pribadi apa pun. Semua yang ditampilkannya dibaca di iPhone Anda dan tetap di sana.",
+    "updated": "Terakhir diperbarui: {date}",
+    "intro": "DeviceCard menunjukkan isi iPhone Anda. Informasi tersebut dibaca di iPhone Anda dan tetap di sana. App ini tidak mengumpulkan, menyimpan, atau membagikan data pribadi apa pun. Tidak ada akun, iklan, maupun analitik.",
+    "sections": [
+      {"title": "Informasi perangkat", "text": ["Model, chip, memori, penyimpanan, baterai, layar, kamera, jaringan, sensor, dan detail sistem dibaca dari iOS di iPhone Anda, saat app terbuka atau saat salah satu widget-nya diperbarui. Data ini tidak pernah dikirim ke mana pun.", "Alamat jaringan yang ditampilkan di halaman Jaringan tidak pernah keluar dari iPhone Anda dan tidak disertakan dalam gambar yang dibagikan."]},
+      {"title": "Tren", "text": ["Untuk menggambar tren penyimpanan dan baterai, DeviceCard menyimpan catatan ruang kosong dan level baterai di iPhone Anda, yang direkam saat app terbuka, saat widget diperbarui, dan selama penyegaran app di latar belakang. Catatan makin dijarangkan seiring usianya dan disimpan selama 90 hari. Seperti data app lainnya, catatan ini disertakan dalam cadangan iPhone Anda, dan menghapus app akan menghapusnya."]},
+      {"title": "Pemeriksaan", "text": ["Pemeriksaan menggunakan layar, layar sentuh, speaker, haptik, sensor gerak, kompas, sensor jarak, tombol volume, dan, di iPhone Duo, engsel. Pemeriksaan tidak meminta izin apa pun: tanpa akses ke kamera, mikrofon, lokasi, atau Gerakan & Kebugaran. Hasilnya hanya disimpan di iPhone Anda."]},
+      {"title": "Foto dan berbagi", "text": ["Gambar yang Anda bagikan hanya dikirim ke tujuan yang Anda pilih melalui lembar berbagi. Menyimpan Live Photo memerlukan izin untuk menambahkan ke perpustakaan foto; DeviceCard tidak dapat melihat atau membaca perpustakaan Anda.", "Kode QR App Store yang tercetak di gambar yang dibagikan menautkan ke halaman DeviceCard di App Store. Kode ini tidak berisi informasi apa pun tentang Anda atau perangkat Anda."]},
+      {"title": "Siri, Pintasan, dan Spotlight", "text": ["Jawaban untuk Siri dan Pintasan, seperti sisa penyimpanan atau level baterai, dihitung di iPhone Anda. Halaman-halaman app ditambahkan ke indeks Spotlight di iPhone Anda agar Anda dapat mencarinya."]},
+      {"title": "Ultra Wideband", "text": ["DeviceCard hanya memeriksa apakah iPhone Anda mendukung Ultra Wideband. App ini tidak pernah mencari perangkat di sekitar."]},
+      {"title": "Pembelian", "text": ["Pembelian ditangani oleh Apple melalui App Store. App hanya menerima, di iPhone Anda, catatan tentang apa yang Anda beli agar dapat membuka kuncinya. Kami tidak pernah melihat nama, detail pembayaran, atau Akun Apple Anda."]},
+      {"title": "Tanpa pelacakan", "text": ["App ini tidak berisi kode analitik, iklan, atau pelacakan, dan tidak memiliki server sendiri. App berfungsi secara offline; satu-satunya lalu lintas jaringan terjadi antara iPhone Anda dan Apple saat produk dimuat, dibeli, atau dipulihkan, atau saat Anda membuka App Store dari app."]},
+      {"title": "Pengaturan", "text": ["Preferensi Anda, seperti material, meja, dan ukiran, disimpan di iPhone Anda dan hanya dibagikan dengan widget milik DeviceCard sendiri."]},
+      {"title": "Anak-anak", "text": ["DeviceCard tidak mengumpulkan informasi dari siapa pun, termasuk anak-anak."]},
+      {"title": "Situs web ini", "text": ["Situs ini adalah kumpulan halaman statis yang di-hosting di GitHub Pages. Situs ini tidak menggunakan cookie, analitik, atau sumber daya pihak ketiga. GitHub dapat memproses data teknis seperti alamat IP untuk menyajikan dan melindungi situs; lihat Pernyataan Privasi GitHub."]},
+      {"title": "Perubahan", "text": ["Jika kebijakan ini berubah, versi barunya akan diterbitkan di halaman ini dengan tanggal baru."]}
+    ],
+    "contact": "Ada pertanyaan tentang privasi? Kirim email ke"
+  },
+  "support": {
+    "title": "Dukungan",
+    "description": "Bantuan untuk DeviceCard: data yang dibaca, kesehatan baterai, tren, widget, berbagi, pembelian, pemeriksaan, dan iPhone Duo.",
+    "intro": "Jawaban atas pertanyaan yang paling sering diajukan. Jika pertanyaan Anda tidak ada di sini, kirimkan pesan kepada kami. Setiap pesan dibaca.",
+    "faq": [
+      {"q": "Di mana kesehatan baterai dan jumlah siklus?", "a": "iOS tidak membagikannya, sehingga tidak ada app yang dapat membacanya. Anda dapat melihatnya di app Pengaturan, di Baterai › Kesehatan Baterai. DeviceCard menampilkan level baterai, status pengisian daya, Mode Daya Rendah, dan seiring waktu, tren baterai."},
+      {"q": "Mengapa sebuah data menampilkan tanda pisah?", "a": "Beberapa data muncul sesaat setelah app dibuka. Tanda pisah berarti iOS tidak melaporkan nilai tersebut di iPhone ini, misalnya kamera atau sensor yang tidak dimiliki model ini."},
+      {"q": "Bagaimana cara kerja tren?", "a": "DeviceCard mencatat ruang kosong dan level baterai saat app terbuka, setiap kali widget diperbarui, dan selama penyegaran app di latar belakang. Biarkan Penyegaran App di Latar Belakang menyala untuk DeviceCard (Pengaturan › App › DeviceCard) agar grafiknya lebih lengkap. Halaman Penyimpanan menampilkan 30 hari, halaman Baterai dua hari terakhir. Semuanya tetap di iPhone Anda selama 90 hari."},
+      {"q": "Bagaimana cara menambahkan widget?", "a": "Sentuh dan tahan area kosong di Layar Utama, ketuk Edit, lalu Tambah Widget, dan cari DeviceCard. Untuk Layar Terkunci, sentuh dan tahan Layar Terkunci, ketuk Sesuaikan, lalu Layar Terkunci, dan tambahkan widget penyimpanan."},
+      {"q": "Bagaimana cara membagikan pelat atau menyimpan Live Photo?", "a": "Ketuk kenop berbagi di meja atau di halaman mana pun. Pilih pelat nama atau sebuah pelat di bawah Konten, pilih tata letak, dan seret di pratinjau untuk menggeser cahaya, lalu ketuk Bagikan. Dengan Pro, Live Photo menyimpan cetakan langsung ke Foto (DeviceCard hanya meminta izin untuk menambahkan foto), dan dari sana tetap hidup di Pesan dan app lain."},
+      {"q": "Apa yang gratis, dan apa tambahan dari Pro?", "a": "Gratis: aluminium perak dan grafit, semua meja, berbagi Kartu dengan cap air kecil dan kode QR App Store, pemeriksaan, tren, widget, dan Siri. DeviceCard Pro, pembelian satu kali, menambahkan semua material, tata letak Story, Persegi, dan Dua Halaman, Live Photo, wallpaper, ukiran Anda sendiri, ekspor resolusi tinggi, dan tanpa cap air. Anda juga bisa membeli satu koleksi material saja. Setiap opsi Pro bisa dicoba terlebih dahulu di pratinjau berbagi."},
+      {"q": "Bagaimana cara memulihkan pembelian di iPhone baru?", "a": "Buka Pengaturan di DeviceCard dan ketuk Pulihkan Pembelian, dengan Akun Apple yang sama yang Anda gunakan untuk membeli. DeviceCard Pro dan koleksi juga mendukung Keluarga Berbagi."},
+      {"q": "Apakah pemeriksaan memerlukan izin?", "a": "Tidak. Pemeriksaan tidak menggunakan kamera, mikrofon, lokasi, atau Gerakan & Kebugaran. Tes yang tidak dapat dijalankan di iPhone Anda, misalnya tes lipatan saat iPhone Duo terlipat, ditampilkan sebagai tidak tersedia, bukan gagal."},
+      {"q": "Apa yang dilakukan DeviceCard di iPhone Duo?", "a": "Saat terlipat, layar luar menampilkan pelat nama dengan deretan kenop di sampingnya. Saat dibuka, pelat dan detailnya berada di halaman yang berhadapan di kedua sisi engsel. Setengah terbuka di atas meja, pelat nama berdiri tegak dan lampu mengikuti engsel. Pemeriksaan menambahkan sapuan engsel dan tes lipatan, dan tata letak Dua Halaman dicetak dengan proporsi saat terbuka."},
+      {"q": "Bagaimana cara mengganti bahasa?", "a": "DeviceCard mengikuti bahasa iPhone Anda. Untuk menggunakan bahasa lain, buka app Pengaturan, ketuk App, lalu DeviceCard, lalu Bahasa."},
+      {"q": "iPhone mana saja yang didukung?", "a": "Semua iPhone dengan iOS 18 atau lebih baru. Tata letak iPhone Duo memerlukan iPhone Duo."}
+    ],
+    "contact_title": "Kontak",
+    "contact": "Kirim email ke {email}. Jika ada yang tidak berfungsi, sertakan model iPhone dan versi iOS Anda."
+  }
+}

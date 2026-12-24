@@ -1,0 +1,85 @@
+{
+  "meta": {"lang": "en", "locale": "en_US", "label": "English", "dir": "ltr"},
+  "skip": "Skip to content",
+  "language_label": "Language",
+  "nav": {
+    "plates": "The plates",
+    "checkup": "Check-up",
+    "share": "Sharing",
+    "duo": "iPhone Duo",
+    "pro": "Pro",
+    "support": "Support",
+    "privacy": "Privacy"
+  },
+  "hero": {
+    "cta": "Download on the App Store",
+    "note": "Free to download · Check-up, widgets and trends included · No account, no ads",
+    "shot_alt": "DeviceCard on iPhone: a brushed-titanium nameplate with the model, chip, memory, storage and display, above smaller metal plates for each reading"
+  },
+  "shots": {
+    "materials_alt": "The nameplate and plates in another material, lit by the same lamp",
+    "storage_alt": "The Storage page: free space on a meter and 30 days of free space traced on chart-recorder paper",
+    "checkup_alt": "The check-up: a list of tests for the display, touch, speakers, haptics, sensors and buttons, with the result stamped on a plate",
+    "share_alt": "The share composer: a print of the nameplate, the plate picker, layouts and materials",
+    "widgets_alt": "DeviceCard widgets: the nameplate and free storage, in full colour and tinted",
+    "cover_alt": "iPhone Duo folded: the nameplate on the cover screen with a rail of knobs beside it",
+    "book_alt": "iPhone Duo unfolded: plates on the left page, a section's details on the right",
+    "tabletop_alt": "iPhone Duo half-open on a table: the nameplate stands on the upper half, the plates lie on the lower half"
+  },
+  "pro": {
+    "free_title": "Free",
+    "free": ["Silver and graphite aluminum", "Every desk", "Sharing a Card, with the App Store code", "Check-up, trends, widgets and Siri"],
+    "cta": "Unlock in the app"
+  },
+  "foot": {
+    "rights": "© 2026 hiimobapps. Made by one developer.",
+    "contact": "Contact",
+    "apple": "Apple, iPhone, iPhone Duo, Siri and App Store are trademarks of Apple Inc."
+  },
+  "notfound": {
+    "title": "Nothing engraved here",
+    "text": "The page you were looking for isn't on this plate.",
+    "back": "Back to DeviceCard"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "description": "DeviceCard collects no personal data. Everything it shows is read on your iPhone and stays there.",
+    "updated": "Last updated: {date}",
+    "intro": "DeviceCard shows what your iPhone is made of. It reads that information on your iPhone and keeps it there. It does not collect, store or share any personal data. There is no account, no advertising and no analytics.",
+    "sections": [
+      {"title": "Device information", "text": ["The model, chip, memory, storage, battery, display, cameras, network, sensors and system details are read from iOS on your iPhone, while the app is open or when one of its widgets refreshes. They are never sent anywhere.", "Network addresses shown on the Network page never leave your iPhone and are left out of shared images."]},
+      {"title": "Trends", "text": ["To draw the storage and battery trends, DeviceCard keeps a log of free space and battery level on your iPhone, recorded while the app is open, when its widgets refresh and during background app refresh. The log is thinned as it ages and kept for 90 days. Like other app data, it is included in your iPhone backups, and deleting the app deletes it."]},
+      {"title": "Check-up", "text": ["The check-up uses the display, touch screen, speakers, haptics, motion sensors, compass, proximity sensor, volume buttons and, on iPhone Duo, the hinge. It asks for no permission: no camera, microphone, location or Motion & Fitness access. Results are stored on your iPhone only."]},
+      {"title": "Photos and sharing", "text": ["Images you share go only where you send them through the share sheet. Saving a Live Photo asks for permission to add to your photo library; DeviceCard cannot see or read your library.", "The App Store code printed on shared images links to DeviceCard's page on the App Store. It contains no information about you or your device."]},
+      {"title": "Siri, Shortcuts and Spotlight", "text": ["Answers to Siri and Shortcuts, such as free storage or battery level, are worked out on your iPhone. The app's pages are added to Spotlight's index on your iPhone so you can search for them."]},
+      {"title": "Ultra Wideband", "text": ["DeviceCard only checks whether your iPhone supports Ultra Wideband. It never looks for nearby devices."]},
+      {"title": "Purchases", "text": ["Purchases are handled by Apple through the App Store. The app only receives, on your iPhone, a record of what you bought so it can unlock it. We never see your name, your payment details or your Apple Account."]},
+      {"title": "No tracking", "text": ["The app contains no analytics, advertising or tracking code and has no server of its own. It works offline; the only network traffic is between your iPhone and Apple when products are loaded, bought or restored, or when you open the App Store from the app."]},
+      {"title": "Settings", "text": ["Your preferences, such as the material, the desk and your engraving, are stored on your iPhone and shared only with DeviceCard's own widgets."]},
+      {"title": "Children", "text": ["DeviceCard does not collect information from anyone, including children."]},
+      {"title": "This website", "text": ["This site is a set of static pages hosted on GitHub Pages. It uses no cookies, analytics or third-party resources. GitHub may process technical data such as IP addresses to deliver and protect the site; see the GitHub Privacy Statement."]},
+      {"title": "Changes", "text": ["If this policy changes, the new version will be published on this page with a new date."]}
+    ],
+    "contact": "Questions about privacy? Write to"
+  },
+  "support": {
+    "title": "Support",
+    "description": "Help with DeviceCard: readings, battery health, trends, widgets, sharing, purchases, the check-up and iPhone Duo.",
+    "intro": "Answers to the questions people ask most. If yours isn't here, write to us. Every message is read.",
+    "faq": [
+      {"q": "Where are battery health and the cycle count?", "a": "iOS keeps them to itself, so no app can read them. You'll find them in the Settings app under Battery › Battery Health. DeviceCard shows the battery level, the charging state, Low Power Mode and, over time, the battery trend."},
+      {"q": "Why does a reading show a dash?", "a": "Some readings appear a moment after the app opens. A dash means iOS doesn't report that value on this iPhone, for example a camera or sensor the model doesn't have."},
+      {"q": "How do the trends work?", "a": "DeviceCard notes free space and the battery level while it's open, whenever its widgets refresh and during background app refresh. Keep Background App Refresh on for DeviceCard (Settings › Apps › DeviceCard) for fuller charts. The Storage page shows 30 days, the Battery page the last two days. Everything stays on your iPhone for 90 days."},
+      {"q": "How do I add the widgets?", "a": "Touch and hold an empty area of the Home Screen, tap Edit, then Add Widget, and search for DeviceCard. For the Lock Screen, touch and hold the Lock Screen, tap Customize, then Lock Screen, and add the storage widget."},
+      {"q": "How do I share a plate or save a Live Photo?", "a": "Tap the share knob on the desk or on any page. Pick the nameplate or a plate under Subject, choose a layout and drag across the preview to move the light, then tap Share. With Pro, Live Photo saves the print straight to Photos (DeviceCard asks only for permission to add photos), from where it stays live in Messages and other apps."},
+      {"q": "What's free, and what does Pro add?", "a": "Free: silver and graphite aluminum, every desk, sharing a Card with a small watermark and the App Store code, the check-up, trends, widgets and Siri. DeviceCard Pro, a one-time purchase, adds every material, the Story, Square and Spread layouts, Live Photos, wallpapers, your own engraving, high-resolution export and no watermark. You can also buy a single material collection. Every Pro option can be tried in the share preview first."},
+      {"q": "How do I restore purchases on a new iPhone?", "a": "Open Settings in DeviceCard and tap Restore Purchases, using the same Apple Account you bought with. DeviceCard Pro and the collections also work with Family Sharing."},
+      {"q": "Does the check-up need any permissions?", "a": "No. It doesn't use the camera, microphone, location or Motion & Fitness. Tests that can't run on your iPhone, for example the crease test when iPhone Duo is folded, are shown as unavailable rather than failed."},
+      {"q": "What does DeviceCard do on iPhone Duo?", "a": "Folded, the cover screen holds the nameplate with a rail of knobs beside it. Unfolded, the plates and their details sit on facing pages either side of the hinge. Half-open on a table, the nameplate stands up and the lamp follows the hinge. The check-up adds a hinge sweep and a crease test, and the Spread layout prints in the unfolded proportions."},
+      {"q": "How do I change the language?", "a": "DeviceCard follows your iPhone's language. To use another one, open the Settings app, tap Apps, then DeviceCard, then Language."},
+      {"q": "Which iPhones are supported?", "a": "Any iPhone with iOS 18 or later. The iPhone Duo layouts need iPhone Duo."}
+    ],
+    "contact_title": "Contact",
+    "contact": "Write to {email}. If something isn't working, include your iPhone model and iOS version."
+  }
+}

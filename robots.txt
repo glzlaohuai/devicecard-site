@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://devicecard.hiimobapps.cn/sitemap.xml

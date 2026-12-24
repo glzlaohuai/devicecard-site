@@ -1,0 +1,85 @@
+{
+  "meta": {"lang": "pt-BR", "locale": "pt_BR", "label": "Português (Brasil)", "dir": "ltr"},
+  "skip": "Pular para o conteúdo",
+  "language_label": "Idioma",
+  "nav": {
+    "plates": "As placas",
+    "checkup": "Verificação",
+    "share": "Compartilhamento",
+    "duo": "iPhone Duo",
+    "pro": "Pro",
+    "support": "Suporte",
+    "privacy": "Privacidade"
+  },
+  "hero": {
+    "cta": "Baixar na App Store",
+    "note": "Download gratuito · Verificação, widgets e tendências incluídos · Sem conta, sem anúncios",
+    "shot_alt": "DeviceCard no iPhone: uma placa de identificação de titânio escovado com o modelo, o chip, a memória, o armazenamento e a tela, acima de placas de metal menores, uma para cada dado"
+  },
+  "shots": {
+    "materials_alt": "A placa de identificação e as placas em outro material, iluminadas pela mesma luminária",
+    "storage_alt": "A página Armazenamento: o espaço livre em um medidor e 30 dias de espaço livre traçados no papel de um registrador gráfico",
+    "checkup_alt": "A verificação: uma lista de testes de tela, toque, alto-falantes, retorno tátil, sensores e botões, com o resultado carimbado em uma placa",
+    "share_alt": "A tela de compartilhamento: uma impressão da placa de identificação, a escolha da placa, os formatos e os materiais",
+    "widgets_alt": "Widgets do DeviceCard: a placa de identificação e o armazenamento livre, em cores e tingidos",
+    "cover_alt": "iPhone Duo fechado: a placa de identificação na tela externa, com uma fileira de botões giratórios ao lado",
+    "book_alt": "iPhone Duo aberto: as placas na página da esquerda, os detalhes de uma seção na da direita",
+    "tabletop_alt": "iPhone Duo entreaberto sobre a mesa: a placa de identificação fica em pé na metade de cima, e as placas ficam deitadas na metade de baixo"
+  },
+  "pro": {
+    "free_title": "Grátis",
+    "free": ["Alumínio prata e grafite", "Todas as mesas", "Compartilhamento em Cartão, com o código da App Store", "Verificação, tendências, widgets e Siri"],
+    "cta": "Desbloqueie no app"
+  },
+  "foot": {
+    "rights": "© 2026 hiimobapps. Feito por um único desenvolvedor.",
+    "contact": "Contato",
+    "apple": "Apple, iPhone, iPhone Duo, Siri e App Store são marcas comerciais da Apple Inc."
+  },
+  "notfound": {
+    "title": "Nada gravado aqui",
+    "text": "A página que você procura não está nesta placa.",
+    "back": "Voltar ao DeviceCard"
+  },
+  "privacy": {
+    "title": "Política de Privacidade",
+    "description": "O DeviceCard não coleta nenhum dado pessoal. Tudo o que ele mostra é lido no seu iPhone e fica nele.",
+    "updated": "Última atualização: {date}",
+    "intro": "O DeviceCard mostra do que o seu iPhone é feito. Ele lê essas informações no seu iPhone e as mantém nele. Ele não coleta, não armazena e não compartilha nenhum dado pessoal. Não há conta, publicidade nem análises.",
+    "sections": [
+      {"title": "Informações do dispositivo", "text": ["O modelo, o chip, a memória, o armazenamento, a bateria, a tela, as câmeras, a rede, os sensores e os detalhes do sistema são lidos do iOS no seu iPhone, enquanto o app está aberto ou quando um dos widgets é atualizado. Eles nunca são enviados para lugar nenhum.", "Os endereços de rede exibidos na página Rede nunca saem do seu iPhone e ficam de fora das imagens compartilhadas."]},
+      {"title": "Tendências", "text": ["Para traçar as tendências de armazenamento e bateria, o DeviceCard mantém no seu iPhone um registro do espaço livre e do nível da bateria, anotados enquanto o app está aberto, quando os widgets são atualizados e durante a atualização em segundo plano. O registro fica mais espaçado com o tempo e é mantido por 90 dias. Como os outros dados de apps, ele é incluído nos backups do seu iPhone, e apagar o app apaga o registro."]},
+      {"title": "Verificação", "text": ["A verificação usa a tela, a tela sensível ao toque, os alto-falantes, o retorno tátil, os sensores de movimento, a bússola, o sensor de proximidade, os botões de volume e, no iPhone Duo, a dobradiça. Ela não pede nenhuma permissão: nem câmera, nem microfone, nem localização, nem acesso a Movimento e Preparo Físico. Os resultados ficam armazenados apenas no seu iPhone."]},
+      {"title": "Fotos e compartilhamento", "text": ["As imagens que você compartilha vão apenas para onde você as envia pela folha de compartilhamento. Ao salvar uma Live Photo, o DeviceCard pede permissão para adicionar itens à sua fototeca; ele não consegue ver nem ler a sua fototeca.", "O código da App Store impresso nas imagens compartilhadas leva à página do DeviceCard na App Store. Ele não contém nenhuma informação sobre você ou o seu dispositivo."]},
+      {"title": "Siri, Atalhos e Spotlight", "text": ["As respostas da Siri e dos Atalhos, como o armazenamento livre ou o nível da bateria, são calculadas no seu iPhone. As páginas do app são adicionadas ao índice do Spotlight no seu iPhone para que você possa buscá-las."]},
+      {"title": "Banda ultralarga", "text": ["O DeviceCard apenas verifica se o seu iPhone é compatível com banda ultralarga. Ele nunca procura dispositivos próximos."]},
+      {"title": "Compras", "text": ["As compras são processadas pela Apple por meio da App Store. O app só recebe, no seu iPhone, um registro do que você comprou para poder desbloquear. Nunca vemos o seu nome, os seus dados de pagamento nem a sua Conta Apple."]},
+      {"title": "Sem rastreamento", "text": ["O app não contém código de análise, publicidade ou rastreamento e não tem servidor próprio. Ele funciona off-line; o único tráfego de rede acontece entre o seu iPhone e a Apple, quando produtos são carregados, comprados ou restaurados, ou quando você abre a App Store pelo app."]},
+      {"title": "Ajustes", "text": ["Suas preferências, como o material, a mesa e a sua gravação, ficam armazenadas no seu iPhone e são compartilhadas apenas com os widgets do próprio DeviceCard."]},
+      {"title": "Crianças", "text": ["O DeviceCard não coleta informações de ninguém, incluindo crianças."]},
+      {"title": "Este site", "text": ["Este site é um conjunto de páginas estáticas hospedadas no GitHub Pages. Ele não usa cookies, análises nem recursos de terceiros. O GitHub pode tratar dados técnicos, como endereços IP, para disponibilizar e proteger o site; consulte a Declaração de Privacidade do GitHub."]},
+      {"title": "Alterações", "text": ["Se esta política mudar, a nova versão será publicada nesta página com uma nova data."]}
+    ],
+    "contact": "Dúvidas sobre privacidade? Escreva para"
+  },
+  "support": {
+    "title": "Suporte",
+    "description": "Ajuda com o DeviceCard: dados, saúde da bateria, tendências, widgets, compartilhamento, compras, verificação e iPhone Duo.",
+    "intro": "Respostas às perguntas mais frequentes. Se a sua não estiver aqui, escreva para nós. Todas as mensagens são lidas.",
+    "faq": [
+      {"q": "Onde ficam a saúde da bateria e a contagem de ciclos?", "a": "O iOS guarda esses dados para si, então nenhum app consegue lê-los. Você os encontra no app Ajustes, em Bateria › Saúde da Bateria. O DeviceCard mostra o nível da bateria, o estado de carregamento, o Modo Pouca Energia e, com o tempo, a tendência da bateria."},
+      {"q": "Por que um dado aparece como um traço?", "a": "Alguns dados aparecem um instante depois que o app abre. Um traço significa que o iOS não informa esse valor neste iPhone, por exemplo, uma câmera ou um sensor que o modelo não tem."},
+      {"q": "Como funcionam as tendências?", "a": "O DeviceCard anota o espaço livre e o nível da bateria enquanto está aberto, sempre que os widgets são atualizados e durante a atualização em segundo plano. Mantenha a Atualização em 2º Plano ativada para o DeviceCard (Ajustes › Apps › DeviceCard) para ter gráficos mais completos. A página Armazenamento mostra 30 dias, e a página Bateria, os últimos dois dias. Tudo fica no seu iPhone por 90 dias."},
+      {"q": "Como adiciono os widgets?", "a": "Toque e mantenha pressionada uma área vazia da Tela de Início, toque em Editar, depois em Adicionar Widget, e busque DeviceCard. Para a Tela Bloqueada, toque e mantenha pressionada a Tela Bloqueada, toque em Personalizar, depois em Tela Bloqueada, e adicione o widget de armazenamento."},
+      {"q": "Como compartilho uma placa ou salvo uma Live Photo?", "a": "Toque no botão giratório de compartilhamento na mesa ou em qualquer página. Em Conteúdo, escolha a placa de identificação ou outra placa, escolha um formato e arraste sobre a pré-visualização para mover a luz; depois toque em Compartilhar. Com o Pro, a opção Live Photo salva a imagem direto em Fotos (o DeviceCard pede apenas permissão para adicionar fotos), e de lá ela continua animada no app Mensagens e em outros apps."},
+      {"q": "O que é grátis e o que o Pro acrescenta?", "a": "Grátis: alumínio prata e grafite, todas as mesas, o compartilhamento em Cartão com uma pequena marca d’água e o código da App Store, a verificação, as tendências, os widgets e a Siri. O DeviceCard Pro, uma compra única, acrescenta todos os materiais, os formatos Story, Quadrado e Página dupla, Live Photos, imagens de fundo, sua própria gravação, exportação em alta resolução e imagens sem marca d’água. Você também pode comprar uma única coleção de materiais. Toda opção Pro pode ser testada antes na pré-visualização do compartilhamento."},
+      {"q": "Como restauro as compras em um iPhone novo?", "a": "Abra Ajustes no DeviceCard e toque em Restaurar compras, usando a mesma Conta Apple da compra. O DeviceCard Pro e as coleções também funcionam com o Compartilhamento Familiar."},
+      {"q": "A verificação precisa de alguma permissão?", "a": "Não. Ela não usa a câmera, o microfone, a localização nem Movimento e Preparo Físico. Testes que não podem ser feitos no seu iPhone, como o teste da dobra com o iPhone Duo fechado, aparecem como indisponíveis, e não como reprovados."},
+      {"q": "O que o DeviceCard faz no iPhone Duo?", "a": "Fechado, o iPhone Duo mostra a placa de identificação na tela externa, com uma fileira de botões giratórios ao lado. Aberto, ele mostra as placas e os detalhes em páginas lado a lado, uma de cada lado da dobradiça. Entreaberto sobre a mesa, ele deixa a placa em pé e a luminária acompanha a dobradiça. A verificação inclui uma varredura da dobradiça e um teste da dobra, e o formato Página dupla é impresso nas proporções do aparelho aberto."},
+      {"q": "Como mudo o idioma?", "a": "O DeviceCard segue o idioma do seu iPhone. Para usar outro, abra o app Ajustes, toque em Apps, depois em DeviceCard e em Idioma."},
+      {"q": "Quais modelos de iPhone são compatíveis?", "a": "Qualquer iPhone com iOS 18 ou posterior. Os layouts do iPhone Duo exigem um iPhone Duo."}
+    ],
+    "contact_title": "Contato",
+    "contact": "Escreva para {email}. Se algo não estiver funcionando, informe o modelo do seu iPhone e a versão do iOS."
+  }
+}

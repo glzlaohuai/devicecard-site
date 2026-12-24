@@ -1,0 +1,85 @@
+{
+  "meta": {"lang": "tr", "locale": "tr_TR", "label": "Türkçe", "dir": "ltr"},
+  "skip": "İçeriğe atla",
+  "language_label": "Dil",
+  "nav": {
+    "plates": "Künyeler",
+    "checkup": "Aygıt Kontrolü",
+    "share": "Paylaşım",
+    "duo": "iPhone Duo",
+    "pro": "Pro",
+    "support": "Destek",
+    "privacy": "Gizlilik"
+  },
+  "hero": {
+    "cta": "App Store’dan İndirin",
+    "note": "Ücretsiz indirin · Aygıt kontrolü, araç takımları ve grafikler dahil · Hesap yok, reklam yok",
+    "shot_alt": "iPhone’da DeviceCard: model, çip, bellek, saklama alanı ve ekranın yazılı olduğu fırçalanmış titanyum bir künye; altında her ölçüm için daha küçük metal künyeler"
+  },
+  "shots": {
+    "materials_alt": "Başka bir malzemeden künye ve künyeler, aynı lambayla aydınlatılmış",
+    "storage_alt": "Saklama Alanı sayfası: bir göstergede boş alan ve kayıt cihazı kâğıdına çizilmiş 30 günlük boş alan",
+    "checkup_alt": "Aygıt kontrolü: ekran, dokunma, hoparlörler, dokunuşlar, sensörler ve düğmeler için test listesi; sonuç bir künyeye damgalanmış",
+    "share_alt": "Paylaşım ekranı: künyenin baskısı, künye seçici, düzenler ve malzemeler",
+    "widgets_alt": "DeviceCard araç takımları: künye ve boş alan, tam renkli ve renklendirilmiş",
+    "cover_alt": "Kapalı iPhone Duo: dış ekranda künye, yanında bir sıra ayar düğmesi",
+    "book_alt": "Açık iPhone Duo: bir sayfada künyeler, karşı sayfada bir bölümün ayrıntıları",
+    "tabletop_alt": "Masada yarı açık iPhone Duo: künye üst yarıda dik duruyor, künyeler alt yarıda yatıyor"
+  },
+  "pro": {
+    "free_title": "Ücretsiz",
+    "free": ["Gümüş ve grafit alüminyum", "Tüm masalar", "App Store koduyla Kart paylaşımı", "Aygıt kontrolü, grafikler, araç takımları ve Siri"],
+    "cta": "Uygulamada kilidi açın"
+  },
+  "foot": {
+    "rights": "© 2026 hiimobapps. Tek bir geliştiricinin elinden.",
+    "contact": "İletişim",
+    "apple": "Apple, iPhone, iPhone Duo, Siri ve App Store, Apple Inc.’in ticari markalarıdır."
+  },
+  "notfound": {
+    "title": "Burada kazınmış bir şey yok",
+    "text": "Aradığınız sayfa bu künyede değil.",
+    "back": "DeviceCard’a dönün"
+  },
+  "privacy": {
+    "title": "Gizlilik Politikası",
+    "description": "DeviceCard hiçbir kişisel veri toplamaz. Gösterdiği her şey iPhone’unuzda okunur ve orada kalır.",
+    "updated": "Son güncelleme: {date}",
+    "intro": "DeviceCard, iPhone’unuzun neyden yapıldığını gösterir. Bu bilgileri iPhone’unuzda okur ve orada tutar. Hiçbir kişisel veriyi toplamaz, saklamaz veya paylaşmaz. Hesap, reklam ve analiz yoktur.",
+    "sections": [
+      {"title": "Aygıt bilgileri", "text": ["Model, çip, bellek, saklama alanı, pil, ekran, kameralar, ağ, sensörler ve sistem bilgileri; uygulama açıkken veya araç takımlarından biri yenilendiğinde iPhone’unuzdaki iOS’ten okunur. Hiçbir yere gönderilmez.", "Ağ sayfasında gösterilen ağ adresleri iPhone’unuzdan hiç çıkmaz ve paylaşılan görüntülere konmaz."]},
+      {"title": "Grafikler", "text": ["DeviceCard, saklama alanı ve pil grafiklerini çizmek için iPhone’unuzda boş alanın ve pil düzeyinin bir kaydını tutar. Kayıt; uygulama açıkken, araç takımları yenilendiğinde ve arka planda uygulama yenileme sırasında alınır. Eskidikçe seyrekleştirilir ve 90 gün saklanır. Diğer uygulama verileri gibi iPhone yedeklerinize dahil edilir; uygulamayı silmek kaydı da siler."]},
+      {"title": "Aygıt kontrolü", "text": ["Aygıt kontrolü ekranı, dokunmatik ekranı, hoparlörleri, dokunuşları, hareket sensörlerini, pusulayı, yakınlık sensörünü, ses düğmelerini ve iPhone Duo’da menteşeyi kullanır. Hiçbir izin istemez: kameraya, mikrofona, konuma veya Hareket ve Fitness’a erişmez. Sonuçlar yalnızca iPhone’unuzda saklanır."]},
+      {"title": "Fotoğraflar ve paylaşım", "text": ["Paylaştığınız görüntüler yalnızca Paylaşma Sayfası’ndan gönderdiğiniz yere gider. Live Photo kaydetmek, fotoğraf arşivinize ekleme izni ister; DeviceCard arşivinizi göremez ve okuyamaz.", "Paylaşılan görüntülerdeki App Store kodu, App Store’daki DeviceCard sayfasına bağlantı verir. Sizinle veya aygıtınızla ilgili hiçbir bilgi içermez."]},
+      {"title": "Siri, Kestirmeler ve Spotlight", "text": ["Siri’nin ve Kestirmeler’in verdiği yanıtlar, örneğin boş alan veya pil düzeyi, iPhone’unuzda hesaplanır. Uygulamanın sayfaları, aranabilmeleri için iPhone’unuzdaki Spotlight dizinine eklenir."]},
+      {"title": "Ultra Geniş Bant", "text": ["DeviceCard yalnızca iPhone’unuzun Ultra Geniş Bant’ı destekleyip desteklemediğini denetler. Yakındaki aygıtları asla aramaz."]},
+      {"title": "Satın almalar", "text": ["Satın almalar App Store üzerinden Apple tarafından yürütülür. Uygulama, kilidini açabilmek için iPhone’unuzda yalnızca neyi satın aldığınızın kaydını alır. Adınızı, ödeme bilgilerinizi veya Apple Hesabınızı hiçbir zaman görmeyiz."]},
+      {"title": "İzleme yok", "text": ["Uygulamada analiz, reklam veya izleme kodu yoktur ve kendine ait bir sunucusu bulunmaz. Çevrimdışı çalışır; tek ağ trafiği, ürünler yüklenirken, satın alınırken veya geri yüklenirken ya da uygulamadan App Store’u açtığınızda iPhone’unuz ile Apple arasında olur."]},
+      {"title": "Ayarlar", "text": ["Malzeme, masa ve gravürünüz gibi tercihleriniz iPhone’unuzda saklanır ve yalnızca DeviceCard’ın kendi araç takımlarıyla paylaşılır."]},
+      {"title": "Çocuklar", "text": ["DeviceCard, çocuklar dahil hiç kimseden bilgi toplamaz."]},
+      {"title": "Bu web sitesi", "text": ["Bu site, GitHub Pages’te barındırılan statik sayfalardan oluşur. Çerez, analiz veya üçüncü taraf kaynak kullanmaz. GitHub, siteyi sunmak ve korumak için IP adresleri gibi teknik verileri işleyebilir; ayrıntılar için GitHub Gizlilik Bildirimi’ne bakın."]},
+      {"title": "Değişiklikler", "text": ["Bu politika değişirse yeni sürümü, yeni bir tarihle bu sayfada yayımlanır."]}
+    ],
+    "contact": "Gizlilikle ilgili sorularınız mı var? Şu adrese yazın:"
+  },
+  "support": {
+    "title": "Destek",
+    "description": "DeviceCard yardımı: ölçümler, pil sağlığı, grafikler, araç takımları, paylaşım, satın almalar, aygıt kontrolü ve iPhone Duo.",
+    "intro": "En sık sorulan soruların yanıtları. Sorunuz burada yoksa bize yazın. Her mesaj okunur.",
+    "faq": [
+      {"q": "Pil sağlığı ve devir sayısı nerede?", "a": "iOS bu bilgileri kendine saklar, bu yüzden hiçbir uygulama okuyamaz. Ayarlar uygulamasında Pil › Pil Sağlığı bölümünde bulabilirsiniz. DeviceCard pil düzeyini, şarj durumunu, Düşük Güç Modu’nu ve zamanla pil grafiğini gösterir."},
+      {"q": "Bir ölçümde neden kısa çizgi görünüyor?", "a": "Bazı ölçümler uygulama açıldıktan kısa bir süre sonra görünür. Kısa çizgi, iOS’in bu değeri bu iPhone’da bildirmediği anlamına gelir; örneğin modelde bulunmayan bir kamera veya sensör."},
+      {"q": "Grafikler nasıl çalışır?", "a": "DeviceCard boş alanı ve pil düzeyini uygulama açıkken, araç takımları her yenilendiğinde ve arka planda uygulama yenileme sırasında kaydeder. Daha dolu grafikler için DeviceCard’da Arka Planda Uygulama Yenile’yi açık tutun (Ayarlar › Uygulamalar › DeviceCard). Saklama Alanı sayfası 30 günü, Pil sayfası son iki günü gösterir. Her şey 90 gün boyunca iPhone’unuzda kalır."},
+      {"q": "Araç takımlarını nasıl eklerim?", "a": "Ana Ekran’da boş bir alana dokunup basılı tutun, Düzenle’ye, ardından Araç Takımı Ekle’ye dokunun ve DeviceCard’ı arayın. Kilitli Ekran için Kilitli Ekran’a dokunup basılı tutun, Özelleştir’e, ardından Kilitli Ekran’a dokunun ve saklama alanı araç takımını ekleyin."},
+      {"q": "Bir künyeyi nasıl paylaşırım veya Live Photo olarak nasıl kaydederim?", "a": "Masadaki ya da herhangi bir sayfadaki paylaşma düğmesine dokunun. İçerik bölümünden künyeyi veya bir künyeyi seçin, bir düzen belirleyin ve ışığı taşımak için önizlemede sürükleyin, sonra Paylaş’a dokunun. Pro ile Live Photo, baskıyı doğrudan Fotoğraflar’a kaydeder (DeviceCard yalnızca fotoğraf ekleme izni ister); baskı Mesajlar’da ve diğer uygulamalarda canlı kalır."},
+      {"q": "Neler ücretsiz, Pro neler ekliyor?", "a": "Ücretsiz: gümüş ve grafit alüminyum, tüm masalar, küçük bir filigran ve App Store koduyla Kart paylaşımı, aygıt kontrolü, grafikler, araç takımları ve Siri. Tek seferlik bir satın alma olan DeviceCard Pro; tüm malzemeleri, Hikâye, Kare ve Çift Sayfa düzenlerini, Live Photo’ları, duvar kâğıtlarını, kişisel gravürü, yüksek çözünürlüklü dışa aktarmayı ve filigransız görüntüleri ekler. Tek bir malzeme koleksiyonu da satın alabilirsiniz. Her Pro seçeneği önce paylaşım önizlemesinde denenebilir."},
+      {"q": "Yeni bir iPhone’da satın aldıklarımı nasıl geri yüklerim?", "a": "DeviceCard’da Ayarlar’ı açın ve satın alırken kullandığınız Apple Hesabı ile Satın Alınanları Geri Yükle’ye dokunun. DeviceCard Pro ve koleksiyonlar Aile Paylaşımı ile de çalışır."},
+      {"q": "Aygıt kontrolü herhangi bir izin gerektirir mi?", "a": "Hayır. Kamerayı, mikrofonu, konumu veya Hareket ve Fitness’ı kullanmaz. iPhone’unuzda yapılamayan testler, örneğin iPhone Duo kapalıyken kat yeri testi, başarısız olarak değil kullanılamıyor olarak gösterilir."},
+      {"q": "DeviceCard, iPhone Duo’da neler yapar?", "a": "Kapalıyken dış ekran, künyeyi bir sıra ayar düğmesinin yanında gösterir. Açıldığında künyeler ve ayrıntıları, menteşenin iki yanındaki karşılıklı sayfalara yerleşir. Masada yarı açıkken künye ayağa kalkar ve lamba menteşeyi izler. Aygıt kontrolüne bir menteşe taraması ve bir kat yeri testi eklenir; Çift Sayfa düzeni de açık hâlin oranlarında basılır."},
+      {"q": "Dili nasıl değiştiririm?", "a": "DeviceCard, iPhone’unuzun dilini kullanır. Başka bir dil için Ayarlar uygulamasını açın, Uygulamalar’a, ardından DeviceCard’a ve Dil’e dokunun."},
+      {"q": "Hangi iPhone modelleri destekleniyor?", "a": "iOS 18 veya sonrasını çalıştıran tüm iPhone modelleri. iPhone Duo düzenleri için iPhone Duo gerekir."}
+    ],
+    "contact_title": "İletişim",
+    "contact": "{email} adresine yazın. Bir şey çalışmıyorsa iPhone modelinizi ve iOS sürümünüzü belirtin."
+  }
+}

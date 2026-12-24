@@ -1,0 +1,85 @@
+{
+  "meta": {"lang": "de", "locale": "de_DE", "label": "Deutsch", "dir": "ltr"},
+  "skip": "Zum Inhalt springen",
+  "language_label": "Sprache",
+  "nav": {
+    "plates": "Die Schilder",
+    "checkup": "Gerätecheck",
+    "share": "Teilen",
+    "duo": "iPhone Duo",
+    "pro": "Pro",
+    "support": "Support",
+    "privacy": "Datenschutz"
+  },
+  "hero": {
+    "cta": "Laden im App Store",
+    "note": "Kostenlos laden · Gerätecheck, Widgets und Trends inklusive · Kein Account, keine Werbung",
+    "shot_alt": "DeviceCard auf dem iPhone: ein Typenschild aus gebürstetem Titan mit Modell, Chip, Arbeitsspeicher, Speicher und Display, darunter kleinere Metallschilder für jeden Messwert"
+  },
+  "shots": {
+    "materials_alt": "Das Typenschild und die Schilder in einem anderen Material, im Licht derselben Lampe",
+    "storage_alt": "Die Seite „Speicher“: freier Speicher auf einer Messanzeige und 30 Tage freier Speicher, aufgezeichnet auf Registrierpapier",
+    "checkup_alt": "Der Gerätecheck: eine Liste mit Tests für Display, Touch, Lautsprecher, Haptik, Sensoren und Tasten, das Ergebnis auf ein Schild gestempelt",
+    "share_alt": "Die Teilen-Ansicht: ein Abzug des Typenschilds, die Schildauswahl, Layouts und Materialien",
+    "widgets_alt": "DeviceCard-Widgets: das Typenschild und freier Speicher, in voller Farbe und eingefärbt",
+    "cover_alt": "iPhone Duo zugeklappt: das Typenschild auf dem Außendisplay, daneben eine Leiste mit Drehreglern",
+    "book_alt": "iPhone Duo aufgeklappt: Schilder auf der linken Seite, die Details eines Bereichs auf der rechten",
+    "tabletop_alt": "iPhone Duo halb geöffnet auf einem Tisch: Das Typenschild steht auf der oberen Hälfte, die Schilder liegen auf der unteren"
+  },
+  "pro": {
+    "free_title": "Kostenlos",
+    "free": ["Aluminium in Silber und Graphit", "Alle Schreibtische", "Teilen als Karte, mit QR-Code zum App Store", "Gerätecheck, Trends, Widgets und Siri"],
+    "cta": "In der App freischalten"
+  },
+  "foot": {
+    "rights": "© 2026 hiimobapps. Entwickelt von einer einzelnen Person.",
+    "contact": "Kontakt",
+    "apple": "Apple, iPhone, iPhone Duo, Siri und App Store sind Marken der Apple Inc."
+  },
+  "notfound": {
+    "title": "Hier ist nichts graviert",
+    "text": "Die Seite, die du suchst, steht nicht auf diesem Schild.",
+    "back": "Zurück zu DeviceCard"
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "description": "DeviceCard erhebt keine personenbezogenen Daten. Alles, was die App anzeigt, wird auf deinem iPhone ausgelesen und bleibt dort.",
+    "updated": "Zuletzt aktualisiert: {date}",
+    "intro": "DeviceCard zeigt, was in deinem iPhone steckt. Diese Informationen liest die App auf deinem iPhone aus, und dort bleiben sie. Sie erhebt, speichert und teilt keine personenbezogenen Daten. Es gibt keinen Account, keine Werbung und keine Analysedienste.",
+    "sections": [
+      {"title": "Geräteinformationen", "text": ["Modell, Chip, Arbeitsspeicher, Speicher, Batterie, Display, Kameras, Netzwerk, Sensoren und Systemdetails werden auf deinem iPhone von iOS ausgelesen, während die App geöffnet ist oder eines ihrer Widgets aktualisiert wird. Sie werden nirgendwohin gesendet.", "Netzwerkadressen auf der Seite „Netzwerk“ verlassen dein iPhone nie und erscheinen nicht auf geteilten Bildern."]},
+      {"title": "Trends", "text": ["Für die Trends von Speicher und Batterie führt DeviceCard auf deinem iPhone ein Protokoll über freien Speicher und Batteriestand. Es wird aufgezeichnet, während die App geöffnet ist, wenn ihre Widgets aktualisiert werden und während der Hintergrundaktualisierung. Ältere Einträge werden ausgedünnt, und das Protokoll wird 90 Tage lang aufbewahrt. Wie andere App-Daten ist es in den Backups deines iPhone enthalten; wenn du die App löschst, wird es mitgelöscht."]},
+      {"title": "Gerätecheck", "text": ["Der Gerätecheck nutzt Display, Touchscreen, Lautsprecher, Haptik, Bewegungssensoren, Kompass, Näherungssensor, Lautstärketasten und auf dem iPhone Duo das Scharnier. Er fragt nach keiner Berechtigung: kein Zugriff auf Kamera, Mikrofon, Standort oder „Bewegung & Fitness“. Die Ergebnisse werden nur auf deinem iPhone gespeichert."]},
+      {"title": "Fotos und Teilen", "text": ["Bilder, die du teilst, gehen nur dorthin, wohin du sie über das Share-Sheet sendest. Zum Sichern eines Live Photo fragt die App nach der Berechtigung, Fotos zu deiner Fotomediathek hinzuzufügen; deine Mediathek kann DeviceCard weder sehen noch lesen.", "Der QR-Code auf geteilten Bildern führt zur Seite von DeviceCard im App Store. Er enthält keine Informationen über dich oder dein Gerät."]},
+      {"title": "Siri, Kurzbefehle und Spotlight", "text": ["Antworten für Siri und Kurzbefehle, etwa freier Speicher oder Batteriestand, werden auf deinem iPhone ermittelt. Die Seiten der App werden auf deinem iPhone in den Spotlight-Index aufgenommen, damit du nach ihnen suchen kannst."]},
+      {"title": "Ultrabreitband", "text": ["DeviceCard prüft nur, ob dein iPhone Ultrabreitband unterstützt. Die App sucht nie nach Geräten in der Nähe."]},
+      {"title": "Käufe", "text": ["Käufe wickelt Apple über den App Store ab. Die App erhält auf deinem iPhone nur einen Beleg darüber, was du gekauft hast, damit sie es freischalten kann. Wir sehen nie deinen Namen, deine Zahlungsdaten oder deinen Apple Account."]},
+      {"title": "Kein Tracking", "text": ["Die App enthält keinen Code für Analyse, Werbung oder Tracking und hat keinen eigenen Server. Sie funktioniert offline; Netzwerkverkehr entsteht nur zwischen deinem iPhone und Apple, wenn Produkte geladen, gekauft oder wiederhergestellt werden oder wenn du aus der App den App Store öffnest."]},
+      {"title": "Einstellungen", "text": ["Deine Einstellungen, etwa Material, Schreibtisch und Gravur, werden auf deinem iPhone gespeichert und nur mit den Widgets von DeviceCard geteilt."]},
+      {"title": "Kinder", "text": ["DeviceCard erhebt von niemandem Informationen, auch nicht von Kindern."]},
+      {"title": "Diese Website", "text": ["Diese Website besteht aus statischen Seiten, die auf GitHub Pages gehostet werden. Sie verwendet keine Cookies, keine Analysedienste und keine Ressourcen von Drittanbietern. GitHub kann technische Daten wie IP-Adressen verarbeiten, um die Website bereitzustellen und zu schützen; siehe die Datenschutzerklärung von GitHub."]},
+      {"title": "Änderungen", "text": ["Wenn sich diese Datenschutzerklärung ändert, wird die neue Fassung mit neuem Datum auf dieser Seite veröffentlicht."]}
+    ],
+    "contact": "Fragen zum Datenschutz? Schreib an"
+  },
+  "support": {
+    "title": "Support",
+    "description": "Hilfe zu DeviceCard: Messwerte, Batteriezustand, Trends, Widgets, Teilen, Käufe, Gerätecheck und iPhone Duo.",
+    "intro": "Antworten auf die häufigsten Fragen. Ist deine nicht dabei, schreib uns. Jede Nachricht wird gelesen.",
+    "faq": [
+      {"q": "Wo finde ich Batteriezustand und Ladezyklen?", "a": "iOS gibt diese Werte nicht frei, deshalb kann keine App sie auslesen. Du findest sie in der App „Einstellungen“ unter „Batterie“ › „Batteriezustand“. DeviceCard zeigt den Batteriestand, den Ladestatus, den Stromsparmodus und mit der Zeit den Verlauf der Batterie."},
+      {"q": "Warum steht bei einem Messwert ein Strich?", "a": "Manche Messwerte erscheinen erst einen Moment nach dem Öffnen der App. Ein Strich bedeutet, dass iOS diesen Wert auf diesem iPhone nicht liefert, etwa für eine Kamera oder einen Sensor, die das Modell nicht hat."},
+      {"q": "Wie funktionieren die Trends?", "a": "DeviceCard notiert freien Speicher und Batteriestand, während die App geöffnet ist, bei jeder Aktualisierung ihrer Widgets und während der Hintergrundaktualisierung. Lass die Hintergrundaktualisierung für DeviceCard eingeschaltet („Einstellungen“ › „Apps“ › „DeviceCard“), damit die Diagramme vollständiger werden. Die Seite „Speicher“ zeigt 30 Tage, die Seite „Batterie“ die letzten zwei Tage. Alles bleibt 90 Tage lang auf deinem iPhone."},
+      {"q": "Wie füge ich die Widgets hinzu?", "a": "Lege den Finger auf einen freien Bereich des Home-Bildschirms, tippe auf „Bearbeiten“ und dann auf „Widget hinzufügen“ und suche nach DeviceCard. Für den Sperrbildschirm legst du den Finger auf den Sperrbildschirm, tippst auf „Anpassen“ und dann auf „Sperrbildschirm“ und fügst das Speicher-Widget hinzu."},
+      {"q": "Wie teile ich ein Schild oder sichere ein Live Photo?", "a": "Tippe auf den Teilen-Knopf auf dem Schreibtisch oder auf einer beliebigen Seite. Wähle unter „Motiv“ das Typenschild oder ein Schild, wähle ein Layout und ziehe über die Vorschau, um das Licht zu bewegen; tippe dann auf „Teilen“. Mit Pro sichert „Live Photo“ den Abzug direkt in „Fotos“ (DeviceCard fragt nur nach der Berechtigung, Fotos hinzuzufügen); von dort aus bleibt er in „Nachrichten“ und anderen Apps ein Live Photo."},
+      {"q": "Was ist kostenlos, und was bietet Pro?", "a": "Kostenlos: Aluminium in Silber und Graphit, alle Schreibtische, Teilen als Karte mit kleinem Wasserzeichen und QR-Code zum App Store, der Gerätecheck, Trends, Widgets und Siri. DeviceCard Pro, ein einmaliger Kauf, bietet zusätzlich alle Materialien, die Layouts Story, Quadrat und Doppelseite, Live Photos, Hintergrundbilder, deine eigene Gravur, Export in hoher Auflösung und Bilder ohne Wasserzeichen. Du kannst auch eine einzelne Materialkollektion kaufen. Jede Pro-Option lässt sich vorher in der Vorschau zum Teilen ausprobieren."},
+      {"q": "Wie stelle ich Käufe auf einem neuen iPhone wieder her?", "a": "Öffne in DeviceCard die Einstellungen und tippe auf „Käufe wiederherstellen“ – mit demselben Apple Account, mit dem du gekauft hast. DeviceCard Pro und die Kollektionen funktionieren auch mit der Familienfreigabe."},
+      {"q": "Braucht der Gerätecheck Berechtigungen?", "a": "Nein. Er verwendet weder Kamera noch Mikrofon, Standort oder „Bewegung & Fitness“. Tests, die auf deinem iPhone nicht möglich sind, etwa der Falztest bei zugeklapptem iPhone Duo, werden als „nicht verfügbar“ angezeigt statt als „nicht bestanden“."},
+      {"q": "Was macht DeviceCard auf dem iPhone Duo?", "a": "Zugeklappt zeigt das Außendisplay das Typenschild, daneben eine Leiste mit Drehreglern. Aufgeklappt liegen die Schilder und ihre Details auf gegenüberliegenden Seiten links und rechts vom Scharnier. Halb geöffnet auf einem Tisch stellt sich das Typenschild auf, und die Lampe folgt dem Scharnier. Der Gerätecheck ergänzt einen Schwenktest fürs Scharnier und einen Falztest, und das Layout „Doppelseite“ druckt im Format des aufgeklappten Geräts."},
+      {"q": "Wie ändere ich die Sprache?", "a": "DeviceCard verwendet die Sprache deines iPhone. Für eine andere öffnest du die App „Einstellungen“, tippst auf „Apps“, dann auf „DeviceCard“ und anschließend auf „Sprache“."},
+      {"q": "Welche iPhone-Modelle werden unterstützt?", "a": "Jedes iPhone mit iOS 18 oder neuer. Die Layouts für das iPhone Duo erfordern ein iPhone Duo."}
+    ],
+    "contact_title": "Kontakt",
+    "contact": "Schreib an {email}. Wenn etwas nicht funktioniert, nenne bitte dein iPhone-Modell und deine iOS-Version."
+  }
+}
